@@ -1,0 +1,10 @@
+[ INFO] 2025-08-05 18:19:47.794 [main] WebUIBaseClass - Driver initialization
+[ INFO] 2025-08-05 18:20:02.304 [main] WebUIBaseClass - Launching URL:-https://opensource-demo.orangehrmlive.com for chrome
+[ INFO] 2025-08-05 18:20:02.741 [main] ExtentReportManager - Test UI_CheckCurrentUrl started execution.
+[ INFO] 2025-08-05 18:20:02.741 [main] LoginPage - Checking url of login page
+[ INFO] 2025-08-05 18:20:11.536 [main] ExtentReportManager - Test UI_CheckCurrentUrl passed.
+[ INFO] 2025-08-05 18:20:11.551 [main] ExtentReportManager - Test UI_CheckErrorMessageForEmptyFields started execution.
+[ INFO] 2025-08-05 18:20:11.551 [main] LoginPage - Checking error message for empty field
+[ INFO] 2025-08-05 18:20:11.598 [main] SeleniumUtils - Clicking on element
+[ INFO] 2025-08-05 18:20:12.350 [main] LoginPage - Error messages are displayed when login without input fields
+[ INFO] 2025-08-05 18:20:17.697 [main] ExtentReportManager - Test UI_CheckErrorMessageForEmptyFields passed.
